@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" fill="none">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#163543"/><stop offset=".54" stop-color="#12303b"/><stop offset="1" stop-color="#0d252f"/>
+    </linearGradient>
+    <linearGradient id="ceiling" x2="0" y2="1">
+      <stop stop-color="#0a1a22"/><stop offset="1" stop-color="#142c35"/>
+    </linearGradient>
+    <linearGradient id="night" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#0c3348"/><stop offset=".58" stop-color="#15516a"/><stop offset="1" stop-color="#b47b58"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x2="1" y2="1">
+      <stop stop-color="#71c3d0" stop-opacity=".42"/><stop offset="1" stop-color="#56a0ac" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#966543"/><stop offset=".15" stop-color="#63442f"/><stop offset="1" stop-color="#302a27"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#ffe2a0"/><stop offset=".36" stop-color="#d6a94d"/><stop offset="1" stop-color="#835c2f"/>
+    </linearGradient>
+    <linearGradient id="velvet" x2="1" y2="1">
+      <stop stop-color="#1a5a60"/><stop offset="1" stop-color="#10343e"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop stop-color="#ffcf75" stop-opacity=".34"/><stop offset=".42" stop-color="#f1ad55" stop-opacity=".13"/><stop offset="1" stop-color="#f1ad55" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow">
+      <stop stop-color="#a2e3e2" stop-opacity=".3"/><stop offset="1" stop-color="#5cb6c4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rain" width="34" height="54" patternUnits="userSpaceOnUse" patternTransform="skewX(-15)">
+      <path d="M4 0v23M20 32v19M31 5v13" stroke="#a9e2e4" stroke-opacity=".32" stroke-width="1.2"/>
+      <path d="M14 9v12M27 39v14" stroke="#d1f3ec" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="wallGrain" width="72" height="90" patternUnits="userSpaceOnUse">
+      <path d="M0 20h72M0 68h72" stroke="#9ec7bc" stroke-opacity=".045"/>
+      <circle cx="13" cy="45" r="1" fill="#decfa0" fill-opacity=".14"/>
+      <circle cx="54" cy="11" r="1.2" fill="#decfa0" fill-opacity=".1"/>
+    </pattern>
+    <clipPath id="windowShape">
+      <path d="M84 427V225a141 141 0 0 1 282 0v202z"/>
+    </clipPath>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dy="11"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep blue plaster and the room's broad, low-lit ceiling. -->
+  <path d="M0 0h1100v114H0z" fill="url(#ceiling)"/>
+  <path d="M0 99 1100 59v566H0z" fill="url(#wall)"/>
+  <path d="M0 99 1100 59v566H0z" fill="url(#wallGrain)"/>
+  <path d="M0 111 1100 72M0 128 1100 89" stroke="#b89b61" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M18 105v495m390-482v483m335-495v493m327-505v508" stroke="#82b6b0" stroke-opacity=".12" stroke-width="3"/>
+  <path d="M31 110v479m382-466v466m328-478v477m325-490v490" stroke="#071b24" stroke-opacity=".46" stroke-width="12"/>
+  <path d="M0 602h1100v22H0z" fill="#bc9b5a"/>
+  <path d="M0 608h1100v9H0z" fill="#f0cc7d" fill-opacity=".7"/>
+
+  <!-- Tall arched window: rain, copper twilight, rooflines and a distant observatory dome. -->
+  <ellipse cx="224" cy="314" rx="270" ry="310" fill="url(#moonGlow)"/>
+  <path d="M69 443V224a156 156 0 0 1 312 0v219z" fill="#06141d" stroke="#927443" stroke-width="17"/>
+  <path d="M84 427V225a141 141 0 0 1 282 0v202z" fill="url(#night)"/>
+  <g clip-path="url(#windowShape)">
+    <circle cx="306" cy="174" r="76" fill="#cae9df" fill-opacity=".15" filter="url(#softGlow)"/>
+    <path d="M286 144a34 34 0 1 0 43 49 29 29 0 0 1-43-49z" fill="#f3ddb0"/>
+    <circle cx="137" cy="195" r="2" fill="#ffe7b0"/><circle cx="182" cy="161" r="1.7" fill="#d6f4ec"/>
+    <circle cx="239" cy="209" r="1.8" fill="#f6e8c2"/><circle cx="347" cy="207" r="1.6" fill="#eff3dc"/>
+    <path d="M70 307 126 274l42 21 53-40 45 30 50-18 60 43v131H70z" fill="#0b2836"/>
+    <path d="m70 354 48-31 43 18 35-35 38 21 50-31 40 22 44-17 42 36v106H70z" fill="#103849"/>
+    <path d="M60 392h326v45H60z" fill="#0c2631"/>
+    <g fill="#efbd69" opacity=".85">
+      <path d="M105 367h4v7h-4zm19-11h4v8h-4zm36 19h4v7h-4zm24-25h4v8h-4zm29 13h4v7h-4zm37-18h4v8h-4zm31 26h4v7h-4zm32-19h4v8h-4zm27 12h4v7h-4zm24-22h4v8h-4z"/>
+      <path d="M147 394h4v8h-4zm53-4h4v9h-4zm61-1h4v7h-4zm47 4h4v8h-4z"/>
+    </g>
+    <!-- The needle dome is a distant landmark, not a puzzle answer. -->
+    <path d="M245 354a35 35 0 0 1 70 0h-70z" fill="#ba8c63"/>
+    <path d="M279 320v35m-54 0h110" stroke="#e2ba77" stroke-width="3"/>
+    <path d="M99 126v336M215 78v390M331 123v338" stroke="#badad2" stroke-opacity=".19" stroke-width="2"/>
+    <path d="M72 298h310" stroke="#badad2" stroke-opacity=".16" stroke-width="3"/>
+    <path d="M75 101h310v365H75z" fill="url(#rain)" opacity=".78"/>
+    <path d="M91 234c52 18 83 10 121-4m-94 74c60 14 97 7 145-13m-127 95c49 13 93 9 141-7" stroke="#dbf8ed" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+  <path d="M59 444V223a166 166 0 0 1 332 0v221" stroke="url(#brass)" stroke-width="8"/>
+  <path d="M76 441V224a149 149 0 0 1 298 0v217" stroke="#f4d18a" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M225 82v363M71 278h310" stroke="#88683f" stroke-width="8"/>
+  <path d="M225 85v358M73 278h305" stroke="#e8c784" stroke-opacity=".76" stroke-width="2"/>
+  <path d="M48 447h356l-16 18H62z" fill="url(#brass)"/>
+
+  <!-- A brass telescope, rolled star maps, and readable volumes on the wall shelf. -->
+  <g filter="url(#shadow)">
+    <path d="M29 462h265v16H29z" fill="#b78e50"/>
+    <path d="M36 478h251v13H36z" fill="#533c2d"/>
+    <path d="M46 405h22v56H46z" fill="#834d36"/><path d="M50 409h14v48H50z" fill="#a66543"/>
+    <path d="M74 390h20v71H74z" fill="#d4b66f"/><path d="M98 398h25v63H98z" fill="#17636a"/>
+    <path d="M127 383h23v78h-23z" fill="#6c3941"/><path d="M156 399h20v62h-20z" fill="#305866"/>
+    <path d="M181 390h25v71h-25z" fill="#c09a58"/><path d="M211 406h19v55h-19z" fill="#1e5e61"/>
+    <path d="M244 422h21v39h-21z" fill="#795138"/>
+    <path d="M34 401h245" stroke="#d6bb7f" stroke-width="3"/>
+    <!-- Telescope displayed between the books. -->
+    <path d="m178 363 103-47 12 20-103 47z" fill="#bd914a" stroke="#f3d28a" stroke-width="3"/>
+    <path d="m183 365 104-48" stroke="#fff0c4" stroke-opacity=".85" stroke-width="2"/>
+    <path d="m276 310 15 24 12-7-15-25z" fill="#edcc83" stroke="#815d35" stroke-width="3"/>
+    <path d="m193 376-18 34m55-59 15 24m-73 43 71-35" stroke="#ac8350" stroke-width="5"/>
+    <path d="M202 392h-18m70-36 15-9" stroke="#f6d997" stroke-width="3"/>
+  </g>
+  <text x="36" y="500" fill="#dbca9f" font-family="Georgia,serif" font-size="10" letter-spacing="2">THE SKY IS AN OPEN BOOK</text>
+
+  <!-- Large celestial chart: the numbers appear here only after using the lens. -->
+  <g filter="url(#shadow)">
+    <path d="M454 131h308v299H454z" fill="#bd9858"/>
+    <path d="M463 140h290v281H463z" fill="#f1d598"/>
+    <path d="M473 150h270v261H473z" fill="#102d39"/>
+    <path d="M484 161h248v239H484z" fill="url(#velvet)" stroke="#d4b874" stroke-width="2"/>
+    <path d="M495 172h226v217H495z" stroke="#c7a961" stroke-opacity=".62"/>
+    <circle cx="608" cy="278" r="92" stroke="#d4b66e" stroke-opacity=".7" stroke-width="2"/>
+    <circle cx="608" cy="278" r="69" stroke="#d4b66e" stroke-opacity=".4" stroke-dasharray="2 7"/>
+    <circle cx="608" cy="278" r="44" stroke="#d4b66e" stroke-opacity=".48"/>
+    <path d="M608 181v194m-96-97h192M540 210l136 136m0-136L540 346" stroke="#d8bd76" stroke-opacity=".31"/>
+    <path d="M527 319 565 236l108-13 33 89" stroke="#e6cf91" stroke-width="2" stroke-dasharray="4 5"/>
+    <g fill="#fff0bd">
+      <circle cx="527" cy="319" r="5"/><circle cx="565" cy="236" r="6"/><circle cx="611" cy="285" r="5"/>
+      <circle cx="673" cy="223" r="7"/><circle cx="706" cy="312" r="5"/>
+    </g>
+    <g fill="#ffe49d" filter="url(#softGlow)">
+      <circle cx="527" cy="319" r="8"/><circle cx="565" cy="236" r="9"/><circle cx="673" cy="223" r="10"/>
+    </g>
+    <path d="M602 198v-10m-5 5h10m72-17v-12m-6 6h12m-143 141v-10m-5 5h10m181 18v-10m-5 5h10" stroke="#f4dfa2" stroke-width="2"/>
+    <path d="m608 260 5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#f0d28b" fill-opacity=".9"/>
+    <circle cx="608" cy="278" r="3" fill="#fff4c9"/>
+    <text x="608" y="126" text-anchor="middle" fill="#fff0bd" font-family="Georgia,serif" font-size="12" letter-spacing="4">THE MERIDIAN AT MIDNIGHT</text>
+    <path d="M485 431h248v11H485z" fill="#714f35"/>
+    <text x="609" y="455" text-anchor="middle" fill="#edcf8e" font-family="Georgia,serif" font-size="10" letter-spacing="3">M. AUREL · ASTRONOMER ROYAL</text>
+    <path d="m454 142-20 24v219l20 25m308-268 20 24v219l-20 25" stroke="#765336" stroke-width="5"/>
+  </g>
+
+  <!-- A deep wall cabinet. Three visible brass wheels sit beneath its glass. -->
+  <g filter="url(#shadow)">
+    <path d="M845 295h164v300H845z" fill="#332c27" stroke="#a87d45" stroke-width="8"/>
+    <path d="M857 308h140v203H857z" fill="#0b2027" stroke="#d5b56e" stroke-width="4"/>
+    <path d="M864 316h126v187H864z" fill="#143944"/>
+    <circle cx="907" cy="366" r="26" fill="#c8e4dc" fill-opacity=".82"/>
+    <circle cx="907" cy="366" r="46" fill="#a9d8d4" fill-opacity=".24" filter="url(#softGlow)"/>
+    <path d="M900 364a9 9 0 1 0 14 6" stroke="#f4e7c1" stroke-width="3"/>
+    <path d="M881 453c25-25 67-25 93 0v39h-93z" fill="#b9864d" fill-opacity=".7"/>
+    <path d="M864 316h126v187H864z" stroke="#6bc0c5" stroke-opacity=".37" stroke-width="5"/>
+    <path d="M851 521h151v57H851z" fill="#1a2729" stroke="#92703e" stroke-width="4"/>
+    <g id="cabinetWheels" fill="#101e23" stroke="url(#brass)" stroke-width="5">
+      <circle cx="881" cy="549" r="17"/><circle cx="927" cy="549" r="17"/><circle cx="973" cy="549" r="17"/>
+    </g>
+    <path d="M927 528v42" stroke="#e8cc83" stroke-width="2"/>
+    <path d="M1009 310v279" stroke="#edcf8f" stroke-width="4"/>
+    <circle cx="1008" cy="455" r="7" fill="#f1d184"/>
+    <path d="M839 294h176" stroke="#f2d48f" stroke-width="5"/>
+  </g>
+
+  <!-- Warm desk and pooled light from the keeper's lamp. -->
+  <ellipse cx="497" cy="546" rx="305" ry="194" fill="url(#lampGlow)"/>
+  <g filter="url(#shadow)">
+    <path d="M259 545 787 545 817 574 231 574z" fill="#d0aa68" stroke="#f1d18b" stroke-width="3"/>
+    <path d="M276 574h496v18H276z" fill="url(#wood)"/>
+    <path d="M294 590h34v111h-34zm420 0h34v111h-34z" fill="#4e382d"/>
+    <path d="M292 596h38m380 0h38" stroke="#bf9358" stroke-width="5"/>
+    <path d="M421 577h192v87H421z" fill="#41322c" stroke="#9a7548" stroke-width="4"/>
+    <path d="M431 585h172v68H431z" fill="#18353a"/>
+    <path d="M494 600h46" stroke="#ebc574" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="517" cy="603" r="8" fill="url(#brass)"/>
+    <path d="M446 627h142" stroke="#c29e63" stroke-opacity=".4"/>
+    <text x="517" y="644" text-anchor="middle" fill="#dfc58b" font-family="Georgia,serif" font-size="11" letter-spacing="2">DRAWER IV</text>
+    <!-- Lamp: honey light against the blue window. -->
+    <path d="M367 539h52l-7 10h-38z" fill="#c58f4e"/>
+    <path d="M392 533v-49l-22-28 14-8 31 34-8 51" fill="#c79650" stroke="#efd08b" stroke-width="3"/>
+    <path d="M359 452q28-40 61 0l-9 23h-42z" fill="url(#brass)" stroke="#f8d995" stroke-width="3"/>
+    <path d="M370 456q18-25 39 0" stroke="#fff1be" stroke-opacity=".8" stroke-width="3"/>
+    <path d="M389 456h4" stroke="#fff6c8" stroke-width="7" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="391" cy="458" r="6" fill="#fff0aa"/>
+    <!-- Open astronomical folio and ink pen on the desktop. -->
+    <path d="M628 543h113l-7 28H620z" fill="#d3bd88"/>
+    <path d="M632 548h45l-3 17h-46zm50 0h49l-4 17h-47z" fill="#efe0bd"/>
+    <path d="m690 549 12 13m-12-13 18-3m-18 3-2 13" stroke="#4a7777" stroke-width="2"/>
+    <path d="m738 528 31-26 3 5-31 27z" fill="#d7ad5c"/>
+    <path d="m767 502 4-10 1 13" fill="#ecdbb2"/>
+    <path d="M243 576h575" stroke="#edc879" stroke-width="2"/>
+  </g>
+
+  <!-- Exit door: a clear, substantial wooden silhouette with a real keypad. -->
+  <g id="doorIllustration" filter="url(#shadow)" transform="translate(-25 0)">
+    <path d="M1016 92h116v515h-116z" fill="#542f32" stroke="#d3aa65" stroke-width="8"/>
+    <path d="M1028 105h91v490h-91z" fill="#17424a" stroke="#8f7048" stroke-width="4"/>
+    <path d="M1040 121h67v176h-67z" fill="#0b2835" stroke="#c9a560" stroke-width="3"/>
+    <path d="M1048 273h51" stroke="#d3aa65" stroke-width="3"/>
+    <path d="M1040 321h67v235h-67z" fill="#16424b" stroke="#bb955a" stroke-width="3"/>
+    <path d="M1048 336h51v202h-51z" fill="#17424a" stroke="#70866e" stroke-opacity=".55"/>
+    <path d="M1051 349h44v46h-44z" fill="#1c3840" stroke="#d3ae67" stroke-width="3"/>
+    <rect x="1057" y="356" width="32" height="12" rx="2" fill="#10252b"/>
+    <g fill="#c8b27a">
+      <circle cx="1062" cy="378" r="2.2"/><circle cx="1073" cy="378" r="2.2"/><circle cx="1084" cy="378" r="2.2"/>
+      <circle cx="1062" cy="386" r="2.2"/><circle cx="1073" cy="386" r="2.2"/><circle cx="1084" cy="386" r="2.2"/>
+    </g>
+    <circle cx="1101" cy="425" r="10" fill="url(#brass)" stroke="#f8df9e" stroke-width="3"/>
+    <path d="M1100 425h12v5h-12" fill="#d9b461"/>
+    <path d="M1014 91h120" stroke="#f0d28d" stroke-width="5"/>
+    <path d="M1017 94v511" stroke="#f5d795" stroke-opacity=".72" stroke-width="3"/>
+  </g>
+
+  <!-- Perspective floorboards and an embroidered rug. -->
+  <path d="M0 624h1100v136H0z" fill="#142b32"/>
+  <path d="M0 625h1100v135H0z" fill="url(#wallGrain)" opacity=".5"/>
+  <path d="M0 625h1100" stroke="#e3bf74" stroke-width="7"/>
+  <g stroke="#9f8657" stroke-opacity=".45">
+    <path d="M540 625 68 760M540 625 230 760M540 625 398 760M540 625 552 760M540 625 723 760M540 625 920 760M540 625 1086 760"/>
+    <path d="M0 668h1100M0 715h1100M0 750h1100"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M383 663q112-28 224 0v82q-112-30-224 0z" fill="#12616a" stroke="#d1ae68" stroke-width="4"/>
+    <path d="M397 673q98-21 196 0v60q-98-22-196 0z" stroke="#f0d18a" stroke-width="2"/>
+    <path d="M411 681q84-17 168 0v44q-84-18-168 0z" stroke="#a94546" stroke-width="4"/>
+    <path d="M439 702q56-43 112 0-56 42-112 0z" stroke="#f4d58e" stroke-width="3"/>
+    <circle cx="495" cy="702" r="7" fill="#efcf7f"/>
+    <path d="m386 675-17-9v77l17-7m221-61 17-9v77l-17-7" fill="#a64e48" stroke="#e0be78" stroke-width="2"/>
+    <path d="M429 664v10m132-10v10m-132 63v9m132-9v9" stroke="#e9cb88" stroke-width="3"/>
+  </g>
+
+  <!-- Lamp hardware and a few glints hold the room's warm/cool balance. -->
+  <path d="M24 540h180m607-366h25m-16-15v28m-3-15h7" stroke="#d7b873" stroke-opacity=".72" stroke-width="2"/>
+  <circle cx="816" cy="174" r="3" fill="#f6d687"/>
+  <circle cx="804" cy="190" r="2" fill="#f6d687"/>
+  <path d="M0 759h1100" stroke="#e8cd8e" stroke-opacity=".32" stroke-width="2"/>
+</svg>

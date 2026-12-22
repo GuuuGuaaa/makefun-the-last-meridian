@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071923">
+  <title>The Last Meridian — An Observatory Escape</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <main id="game" aria-label="The Last Meridian observatory escape room">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <div><small>THE AUREL OBSERVATORY · CASE 04</small><strong>THE LAST MERIDIAN</strong></div>
+      </div>
+      <div class="case-state"><span class="live-dot"></span><span id="roomStatus" aria-live="polite">THE NIGHT WATCH</span></div>
+      <time id="timer" aria-label="Time remaining">10:00</time>
+    </header>
+
+    <section class="room" id="room" aria-label="Rainy observatory at night">
+      <img class="room-art" src="./assets/observatory.svg" alt="A richly furnished observatory: rain on a tall arched city window, astronomical books and telescope, a star chart, brass lamp, writing desk, cabinet, and locked door.">
+      <div class="light-spill" aria-hidden="true"></div>
+      <span class="shelf-key" id="illustratedKey" aria-hidden="true">
+        <svg viewBox="0 0 50 30"><circle cx="10" cy="15" r="7"></circle><circle cx="10" cy="15" r="2.5"></circle><path d="M17 15h29m-8 0v7m9-7v5"></path></svg>
+      </span>
+      <div class="room-inscription" aria-hidden="true">“The sky keeps what the clock forgets.”</div>
+
+      <button class="hotspot shelf-target" data-action="shelf" aria-label="Examine the telescope shelf">
+        <span class="hotspot-label">TELESCOPE SHELF</span>
+      </button>
+      <button class="hotspot chart-target" data-action="chart" aria-label="Examine the ornate star chart">
+        <span class="hotspot-label">CELESTIAL CHART</span>
+      </button>
+      <button class="hotspot desk-target" data-action="desk" aria-label="Examine the writing desk and locked drawer">
+        <span class="hotspot-label">WRITING DESK · DRAWER IV</span>
+      </button>
+      <button class="hotspot lamp-target" data-action="lamp" aria-label="Examine the brass lamp">
+        <span class="hotspot-label">THE KEEPER'S LAMP</span>
+      </button>
+      <button class="hotspot cabinet-target" data-action="cabinet" aria-label="Examine the locked brass cabinet and meridian dial">
+        <span class="hotspot-label">MERIDIAN CABINET · THREE WHEELS</span>
+      </button>
+      <button class="hotspot door-target" data-action="door" aria-label="Examine the observatory exit and keypad">
+        <span class="hotspot-label">EXIT · CODE + KEY</span>
+      </button>
+      <button class="hotspot rug-target" data-action="rug" aria-label="Inspect the edge of the Persian rug">
+        <span class="hotspot-label">LIFT THE RUG</span>
+      </button>
+      <div class="puzzle-etches" aria-hidden="true">
+        <span class="etch etch-desk"><b>IV</b> · SUNBURST LOCK</span>
+        <span class="etch etch-chart">CHART · LENS-READ FAINT INK</span>
+        <span class="etch etch-cabinet">DIAL · 3 WHEELS</span>
+        <span class="etch etch-door">KEYPAD · 3 PINS + KEY</span>
+      </div>
+
+      <div class="cabinet-open-door" id="cabinetOpenDoor" aria-hidden="true"></div>
+      <div class="door-open-state" id="doorOpenState" aria-hidden="true"></div>
+      <div class="chart-reveal" id="chartReveal" aria-hidden="true"></div>
+      <div class="window-glimmer" aria-hidden="true"></div>
+      <div class="win-light" id="winLight" aria-hidden="true"></div>
+      <div class="room-toast" id="roomToast" role="status" aria-live="polite"></div>
+    </section>
+
+    <aside class="inventory" aria-label="Inventory and keeper's notes">
+      <div class="inventory-heading"><span>FIELD KIT</span><span id="itemCount">0 OBJECTS</span></div>
+      <p class="inventory-caption">What you have carried from the room</p>
+      <div class="items" id="items"><p class="inventory-empty">Your pockets are empty.</p></div>
+      <div class="inventory-bottom">
+        <div class="hint-heading"><span>KEEPER'S NOTES</span><span id="hintCount">3 REMAIN</span></div>
+        <p class="hint-copy" id="hintCopy">Let the room speak before asking for help.</p>
+        <button id="hintButton" class="hint-button" type="button" aria-describedby="hintCopy">
+          <span>ASK FOR A HINT</span><span aria-hidden="true">↗</span>
+        </button>
+        <span class="keyboard-note">KEYBOARD: 1–9 · ENTER · ESC</span>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"></div>
+    <section id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalBody" aria-hidden="true" tabindex="-1">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Close dialog">×</button>
+      <div id="modalContent"></div>
+    </section>
+
+    <div class="victory-ribbon" id="victoryRibbon" aria-live="polite" aria-hidden="true">
+      <span class="victory-star" aria-hidden="true">✦</span>
+      <div><strong>THE NIGHT HAS TURNED</strong><span>The door is open. Dawn is waiting.</span></div>
+      <button id="dismissVictory" type="button" aria-label="Dismiss victory message">×</button>
+    </div>
+  </main>
+  <script src="./src/puzzle-rules.js"></script>
+  <script src="./src/main.js"></script>
+</body>
+</html>
